@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maxime Barbier · Data Scientist Machine Learning</title>
+  <meta name="description" content="Portfolio de Maxime Barbier, Data Scientist Machine Learning : LLM et RAG, évaluation, MLOps. Projets, compétences, parcours.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    // Applique le thème mémorisé avant l'affichage, pour éviter un flash.
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="#accueil" class="nav__logo">Maxime Barbier</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="visually-hidden">Ouvrir le menu</span>
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <ul class="nav__list" id="menu">
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#projet-phare">Projet phare</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#carte-mentale">Carte mentale</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-pressed="false">
+        <span class="visually-hidden">Mode sombre</span>
+        <svg class="icon-moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+        <svg class="icon-sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ACCUEIL -->
+    <section class="hero section" id="accueil">
+      <div class="container hero__grid">
+        <div>
+          <p class="eyebrow">Data Scientist Machine Learning</p>
+          <h1 class="hero__title">Des modèles qui répondent à un vrai besoin, <span class="accent">mesurés avant d'être améliorés.</span></h1>
+          <p class="hero__text">
+            Data Scientist en alternance dans le secteur bancaire, spécialisé en IA générative (LLM, RAG, évaluation)
+            et en MLOps. Cinq ans de marketing digital m'ont appris à partir du besoin métier ; la data science
+            m'a appris à le prouver par la mesure.
+          </p>
+          <div class="hero__actions">
+            <a class="button" href="#projet-phare">Voir le projet phare</a>
+            <a class="button button--ghost" href="assets/pdf/CV_Maxime_Barbier_Data_Scientist.pdf">Télécharger mon CV <span class="visually-hidden">(PDF)</span></a>
+          </div>
+          <ul class="social" aria-label="Mes profils">
+            <li><a href="https://github.com/maximebarbier01">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/maxime-barbier-40aba013b/">LinkedIn</a></li>
+            <li><a href="mailto:maximebarbier57@gmail.com">E-mail</a></li>
+          </ul>
+        </div>
+        <ul class="hero__stats" aria-label="En chiffres">
+          <li><strong>13</strong><span>projets OpenClassrooms</span></li>
+          <li><strong>2 ans</strong><span>d'alternance en Data Science</span></li>
+          <li><strong>5 ans</strong><span>de marketing digital</span></li>
+          <li><strong>1</strong><span>démo RAG publique</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section class="section" id="a-propos" aria-labelledby="titre-a-propos">
+      <div class="container about">
+        <h2 class="section__title" id="titre-a-propos">À propos</h2>
+        <div class="about__grid">
+          <div class="about__text">
+            <p>
+              J'ai commencé dans le <strong>marketing digital</strong> (Eduservices, puis Qare) : segmentations clients,
+              études statistiques, pilotage de budgets média, projets de plusieurs mois avec les équipes produit,
+              Ops et technique. C'est là que j'ai pris goût à la donnée.
+            </p>
+            <p>
+              Après une formation de <strong>Data Analyst</strong> au Wagon, où j'ai ensuite été professeur assistant,
+              je prépare le titre <strong>Expert en ingénierie et science des données</strong> (RNCP niveau 7)
+              avec OpenClassrooms, en alternance au <strong>Crédit Agricole de Lorraine</strong>.
+            </p>
+            <p>
+              Ce qui me caractérise : partir du besoin, mesurer avant d'améliorer, et dire clairement les limites
+              de ce que j'ai construit.
+            </p>
+          </div>
+          <dl class="about__facts">
+            <div><dt>Basé à</dt><dd>Metz</dd></div>
+            <div><dt>Alternance</dt><dd>jusqu'en février 2027</dd></div>
+            <div><dt>Langues</dt><dd>Français (natif), anglais (C1)</dd></div>
+            <div><dt>Je cherche</dt><dd>un poste de Data Scientist ML à forte dimension métier</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJET PHARE -->
+    <section class="section section--alt" id="projet-phare" aria-labelledby="titre-phare">
+      <div class="container">
+        <h2 class="section__title" id="titre-phare">Projet phare · Puls-Events RAG v2</h2>
+        <p class="section__subtitle">Projet personnel technique : reprendre un assistant RAG, le mesurer, le corriger et le mettre en ligne.</p>
+
+        <div class="feature">
+          <div class="feature__text">
+            <p>
+              L'assistant recommande des événements culturels du Grand Est à partir d'Open Agenda
+              (recherche vectorielle FAISS + génération Mistral). La v1 n'inventait rien, mais
+              <strong>ne comprenait pas les dates</strong> : à « que faire ce week-end ? », elle se trompait
+              ou affirmait qu'il n'y avait rien. Et elle n'était pas en ligne.
+            </p>
+            <h3>Ce que j'ai fait</h3>
+            <ul class="checklist">
+              <li>Remesuré la v1 sur un <strong>jeu de test figé</strong> de 30 questions, avec des seuils de succès fixés à l'avance.</li>
+              <li>Ajouté un <strong>filtre ville + période</strong> et la date du jour dans la consigne.</li>
+              <li>Comparé 4 modèles générateurs à juge constant : <strong>le moins cher est conservé</strong>.</li>
+              <li>Mis la démo en ligne, avec un <strong>index reconstruit chaque nuit</strong> par GitHub Actions, des limites d'usage et les mentions AI Act / RGPD.</li>
+              <li>Tenu un <strong>registre de 22 décisions</strong>, des coûts réels et du temps passé.</li>
+            </ul>
+          </div>
+          <ul class="kpis" aria-label="Résultats sur le jeu de test">
+            <li><strong>7 / 7</strong><span>questions à date relative réussies (contre 1 à 2 en v1)</span></li>
+            <li><strong>12 / 13</strong><span>questions datées réussies (contre 5 à 7)</span></li>
+            <li><strong>4 / 4</strong><span>refus corrects hors périmètre, 0 fuite de coordonnées</span></li>
+            <li><strong>7,27 €</strong><span>d'API pour tout le projet, hébergement 0 €</span></li>
+          </ul>
+        </div>
+
+        <figure class="figure">
+          <img src="assets/img/puls_architecture_v2.png" width="1600" height="900" loading="lazy"
+               alt="Architecture de la v2 : GitHub Actions construit chaque nuit l'index FAISS à partir d'Open Agenda et le publie en release ; la démo Streamlit le télécharge, filtre par ville et période, puis interroge Mistral.">
+          <figcaption>Architecture de la v2.</figcaption>
+        </figure>
+
+        <div class="feature__links">
+          <a class="button" href="https://puls-events.streamlit.app/">Essayer la démo</a>
+          <a class="button button--ghost" href="https://github.com/maximebarbier01/puls-events-rag">Code sur GitHub</a>
+          <a class="button button--ghost" href="https://github.com/maximebarbier01/puls-events-rag/blob/main/docs/v2/rapport_conduite_projet.md">Rapport de conduite de projet</a>
+        </div>
+        <p class="note">Scénario d'entreprise fictif, assumé dans le rapport ; les mesures, les coûts et le code sont réels.</p>
+      </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section class="section" id="competences" aria-labelledby="titre-competences">
+      <div class="container">
+        <h2 class="section__title" id="titre-competences">Compétences</h2>
+        <p class="section__subtitle">Auto-évaluation de 1 à 5, chaque niveau appuyé par des projets.</p>
+
+        <details class="legend">
+          <summary>Comment lire les niveaux</summary>
+          <ol>
+            <li><strong>Notions</strong> : je sais ce que c'est, sans pratique sur un projet.</li>
+            <li><strong>Guidé</strong> : pratiqué une fois, dans un cadre fourni.</li>
+            <li><strong>Autonome</strong> sur un cas standard.</li>
+            <li><strong>Autonome sur un cas réel</strong> : je justifie mes choix et j'en connais les limites.</li>
+            <li><strong>Pratique quotidienne</strong> en entreprise.</li>
+          </ol>
+        </details>
+
+        <div class="skills">
+          <article class="skills__group">
+            <h3>Données et analyse</h3>
+            <ul class="skill-list">
+              <li class="skill" style="--level:5"><span class="skill__name">Analyse exploratoire et statistiques</span><span class="skill__level">5/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Alternance, Seattle, TechNova</span></li>
+              <li class="skill" style="--level:5"><span class="skill__name">SQL et SAS</span><span class="skill__level">5/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Alternance au quotidien : campagnes, ciblage, jeux d'entraînement</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">Préparation des données</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Home Credit : agrégation multi-tables sans fuite de cible</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">Visualisation (Plotly, matplotlib, seaborn)</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Tous les projets d'analyse</span></li>
+            </ul>
+          </article>
+
+          <article class="skills__group">
+            <h3>Machine Learning</h3>
+            <ul class="skill-list">
+              <li class="skill" style="--level:4"><span class="skill__name">ML supervisé (scikit-learn, XGBoost, LightGBM, CatBoost)</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Seattle, TechNova, Home Credit, Agritech</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">Optimisation et validation (Optuna, seuil métier)</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Home Credit, Agritech</span></li>
+              <li class="skill" style="--level:3"><span class="skill__name">Interprétabilité (SHAP)</span><span class="skill__level">3/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">TechNova, Home Credit</span></li>
+              <li class="skill" style="--level:3"><span class="skill__name">Non supervisé et semi-supervisé</span><span class="skill__level">3/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">BrainScan</span></li>
+              <li class="skill" style="--level:2"><span class="skill__name">Deep learning et vision (PyTorch)</span><span class="skill__level">2/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">BrainScan : embeddings pré-entraînés</span></li>
+            </ul>
+          </article>
+
+          <article class="skills__group">
+            <h3>IA générative</h3>
+            <ul class="skill-list">
+              <li class="skill" style="--level:4"><span class="skill__name">LLM et RAG (LangChain, FAISS, Mistral)</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Puls-Events v1 et v2, SportSee</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">Évaluation de LLM (Ragas, LLM juge, jeux figés)</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">SportSee, Puls-Events v2</span></li>
+              <li class="skill" style="--level:3"><span class="skill__name">Agents et sorties structurées (Pydantic AI, NL→SQL)</span><span class="skill__level">3/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">SportSee</span></li>
+            </ul>
+          </article>
+
+          <article class="skills__group">
+            <h3>Industrialisation</h3>
+            <ul class="skill-list">
+              <li class="skill" style="--level:4"><span class="skill__name">Python et qualité (pytest, ruff, Poetry)</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">130 tests sur Puls-Events, CI sur 4 projets</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">API et déploiement (FastAPI, Docker)</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Futurisys, Home Credit, Puls-Events, Agritech</span></li>
+              <li class="skill" style="--level:3"><span class="skill__name">MLOps (MLflow, CI/CD, dérive, observabilité)</span><span class="skill__level">3/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Home Credit, Agritech, SportSee</span></li>
+              <li class="skill" style="--level:3"><span class="skill__name">Démos (Streamlit)</span><span class="skill__level">3/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Agritech, Puls-Events</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">Git flow et documentation</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Branches, tags, PR, rapports</span></li>
+            </ul>
+          </article>
+
+          <article class="skills__group">
+            <h3>Conduite de projet</h3>
+            <ul class="skill-list">
+              <li class="skill" style="--level:4"><span class="skill__name">Auditer une solution data</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">SportSee, Puls-Events v2</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">Choisir une solution technique</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Registre de 22 décisions</span></li>
+              <li class="skill" style="--level:3"><span class="skill__name">Recueillir les besoins métier</span><span class="skill__level">3/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Cadrage Fashion-Insta, Puls-Events v2</span></li>
+              <li class="skill" style="--level:3"><span class="skill__name">Appui à la décision</span><span class="skill__level">3/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Seuils fixés avant les essais</span></li>
+              <li class="skill" style="--level:3"><span class="skill__name">Piloter délais, coûts et performance</span><span class="skill__level">3/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Journal de projet, plafond de budget</span></li>
+            </ul>
+          </article>
+
+          <article class="skills__group">
+            <h3>Savoir-être</h3>
+            <ul class="skill-list">
+              <li class="skill" style="--level:4"><span class="skill__name">Esprit d'analyse et rigueur</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Instrument de mesure vérifié avant de conclure</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">Honnêteté sur les limites</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Limites de la démo assumées dans le rapport</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">Adaptabilité</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Deux changements d'hébergement en une semaine</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">Travail en équipe</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Marketing, alternance : briefs avec les métiers</span></li>
+              <li class="skill" style="--level:4"><span class="skill__name">Curiosité et apprentissage continu</span><span class="skill__level">4/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Du tabulaire aux LLM en un an</span></li>
+              <li class="skill" style="--level:3"><span class="skill__name">Communication et vulgarisation</span><span class="skill__level">3/5</span><span class="skill__bar" aria-hidden="true"></span><span class="skill__proof">Soutenances, professeur assistant au Wagon</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARTE MENTALE -->
+    <section class="section section--alt" id="carte-mentale" aria-labelledby="titre-carte">
+      <div class="container">
+        <h2 class="section__title" id="titre-carte">Carte mentale et regard sur le métier</h2>
+        <p class="section__subtitle">Comment ma vision du Data Scientist a évolué pendant la formation.</p>
+
+        <div class="compare">
+          <article class="compare__card">
+            <h3>Janvier 2026, au début</h3>
+            <ul>
+              <li>Le Data Scientist construit des modèles prédictifs et les met en production.</li>
+              <li>Projets les plus motivants : ML, MLOps, LLM, cadrage IA.</li>
+              <li>Projets les plus redoutés : le RAG (P9) et les images en semi-supervisé (P7).</li>
+            </ul>
+          </article>
+          <article class="compare__card compare__card--now">
+            <h3>Décembre 2026, aujourd'hui</h3>
+            <ul>
+              <li>Le modèle n'est qu'une partie : besoin, données, mesure et déploiement pèsent autant.</li>
+              <li>Mesurer avant d'améliorer : baseline, jeu de test figé, critères fixés à l'avance.</li>
+              <li>Un instrument de mesure se vérifie aussi, y compris un juge LLM.</li>
+              <li>Le métier inclut le coût et le pilotage : budget d'API, délais, arbitrages écrits.</li>
+              <li>Le RAG que je redoutais est devenu mon projet personnel.</li>
+            </ul>
+          </article>
+        </div>
+
+        <figure class="figure figure--map">
+          <img src="assets/img/carte_mentale.png" loading="lazy"
+               alt="Carte mentale de mes compétences : projets P1 à P13, projet personnel, expériences, compétences, savoir-être et axes de progrès. Le détail est repris dans les sections de cette page.">
+          <figcaption><a href="https://app.xmind.com/asKZoWh6">Ouvrir la carte mentale interactive dans Xmind</a></figcaption>
+        </figure>
+
+        <h3 class="subheading">Mes axes de progrès</h3>
+        <ul class="progress-axes">
+          <li><strong>Cloud et big data</strong> : aucune pratique à ce jour. Prochaine étape : un mini-projet PySpark sur Databricks avec les données Home Credit.</li>
+          <li><strong>Deep learning</strong> : entraîner et affiner un réseau moi-même, au-delà des embeddings pré-entraînés.</li>
+          <li><strong>Pilotage</strong> : relever le temps passé à chaque séance, et pas après coup.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="section" id="projets" aria-labelledby="titre-projets">
+      <div class="container">
+        <h2 class="section__title" id="titre-projets">Projets de formation</h2>
+        <p class="section__subtitle">Parcours OpenClassrooms Data Scientist Machine Learning, classés par bloc de compétences RNCP.</p>
+
+        <div class="filters" role="group" aria-label="Filtrer les projets par bloc de compétences">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true">Tous</button>
+          <button type="button" class="filter" data-filter="bc01" aria-pressed="false">Piloter un projet</button>
+          <button type="button" class="filter" data-filter="bc02" aria-pressed="false">Infrastructure de données</button>
+          <button type="button" class="filter" data-filter="bc03" aria-pressed="false">Créer un modèle</button>
+          <button type="button" class="filter" data-filter="bc05" aria-pressed="false">Optimiser un modèle</button>
+        </div>
+        <p class="visually-hidden" aria-live="polite" id="filtre-statut"></p>
+
+        <ul class="projects">
+          <li class="project" data-bloc="bc03">
+            <p class="project__tag">P2 · Créer un modèle</p>
+            <h3>Analyse des systèmes éducatifs</h3>
+            <p>Quels pays cibler pour l'expansion d'une EdTech ? Analyse exploratoire des données EdStats de la Banque mondiale.</p>
+            <p class="project__stack">pandas · matplotlib · seaborn</p>
+            <a href="assets/pdf/P2_Analyse_EdTech.pdf">Présentation <span class="visually-hidden">du projet 2</span> (PDF)</a>
+          </li>
+          <li class="project" data-bloc="bc03">
+            <p class="project__tag">P3 · Créer un modèle</p>
+            <h3>Consommation énergétique des bâtiments</h3>
+            <p>Prédire la consommation et les émissions des bâtiments de Seattle pour l'objectif de neutralité carbone.</p>
+            <p class="project__stack">scikit-learn · XGBoost · LightGBM · Optuna · Plotly</p>
+            <a href="https://github.com/maximebarbier01/building-energy-Seattle">Code <span class="visually-hidden">du projet 3</span> sur GitHub</a>
+          </li>
+          <li class="project" data-bloc="bc03">
+            <p class="project__tag">P4 · Créer un modèle</p>
+            <h3>Causes d'attrition des salariés</h3>
+            <p>Identifier les facteurs de démission et prédire le risque de départ, avec des explications lisibles par les RH.</p>
+            <p class="project__stack">CatBoost · XGBoost · SHAP · imbalanced-learn</p>
+            <a href="https://github.com/maximebarbier01/technova-attrition">Code <span class="visually-hidden">du projet 4</span> sur GitHub</a>
+          </li>
+          <li class="project" data-bloc="bc02">
+            <p class="project__tag">P5 · Infrastructure de données</p>
+            <h3>Déployer un modèle de ML</h3>
+            <p>API de prédiction avec validation des entrées, authentification, traçabilité en base et déploiement automatisé.</p>
+            <p class="project__stack">FastAPI · PostgreSQL · SQLAlchemy · Docker · GitHub Actions</p>
+            <a href="https://github.com/maximebarbier01/futurisys-ml-api">Code <span class="visually-hidden">du projet 5</span> sur GitHub</a>
+          </li>
+          <li class="project" data-bloc="bc05">
+            <p class="project__tag">P6 et P8 · Optimiser un modèle</p>
+            <h3>Scoring crédit et MLOps</h3>
+            <p>Probabilité de défaut, seuil de décision minimisant le coût métier, suivi MLflow, API, tableau de bord et suivi de la dérive.</p>
+            <p class="project__stack">LightGBM · MLflow · SHAP · ONNX · FastAPI · CI/CD</p>
+            <a href="https://github.com/maximebarbier01/home-credit-mlops">Code <span class="visually-hidden">des projets 6 et 8</span> sur GitHub</a>
+          </li>
+          <li class="project" data-bloc="bc03">
+            <p class="project__tag">P7 · Créer un modèle</p>
+            <h3>Images médicales en semi-supervisé</h3>
+            <p>Détection de tumeurs cérébrales avec peu d'images annotées : embeddings pré-entraînés, clustering et labels faibles.</p>
+            <p class="project__stack">PyTorch · ResNet · UMAP · scikit-learn</p>
+            <a href="https://github.com/maximebarbier01/brainscan-semisupervised">Code <span class="visually-hidden">du projet 7</span> sur GitHub</a>
+          </li>
+          <li class="project" data-bloc="bc03">
+            <p class="project__tag">P9 · Créer un modèle</p>
+            <h3>Système RAG d'événements culturels</h3>
+            <p>Première version de Puls-Events : ingestion Open Agenda, index FAISS, génération Mistral, API et évaluation Ragas.</p>
+            <p class="project__stack">LangChain · FAISS · Mistral · FastAPI · Docker</p>
+            <a href="https://github.com/maximebarbier01/puls-events-rag/tree/v1.0.0">Code <span class="visually-hidden">du projet 9</span> sur GitHub (v1.0.0)</a>
+          </li>
+          <li class="project" data-bloc="bc05">
+            <p class="project__tag">P10 · Optimiser un modèle</p>
+            <h3>Évaluer et fiabiliser un assistant LLM</h3>
+            <p>Audit d'un RAG sportif, protocole Ragas, agent arbitrant entre documents et SQL : faithfulness de 0,27 à 0,94.</p>
+            <p class="project__stack">Ragas · Pydantic AI · Logfire · SQLite · FastAPI</p>
+            <a href="https://github.com/maximebarbier01/sportsee-llm-eval">Code <span class="visually-hidden">du projet 10</span> sur GitHub</a>
+          </li>
+          <li class="project" data-bloc="bc01">
+            <p class="project__tag">P11 · Piloter un projet</p>
+            <h3>Cadrage d'un projet IA</h3>
+            <p>Cadrer un POC de recommandation vestimentaire à partir d'une photo : valeur attendue, budget, planning, profils, aide à la décision du COMEX.</p>
+            <p class="project__stack">Cadrage · business case · planning</p>
+            <a href="assets/pdf/P11_Cadrage_Fashion-Insta.pdf">Présentation <span class="visually-hidden">du projet 11</span> (PDF)</a>
+          </li>
+          <li class="project" data-bloc="bc05">
+            <p class="project__tag">P12 · Optimiser un modèle</p>
+            <h3>Recommandation de cultures</h3>
+            <p>Recommander quoi cultiver selon la parcelle, avec une projection du rendement ou du chiffre d'affaires à partir de données multi-sources.</p>
+            <p class="project__stack">XGBoost · Optuna · MLflow · FastAPI · Streamlit · CI/CD</p>
+            <a href="https://github.com/maximebarbier01/agritech-crop-reco">Code <span class="visually-hidden">du projet 12</span> sur GitHub</a>
+          </li>
+          <li class="project" data-bloc="bc01">
+            <p class="project__tag">P13 · Piloter un projet</p>
+            <h3>Portfolio et projet personnel</h3>
+            <p>Puls-Events v2, son rapport de conduite de projet, la carte mentale et ce portfolio.</p>
+            <p class="project__stack">Conduite de projet · HTML · CSS · accessibilité</p>
+            <a href="#projet-phare">Voir le projet phare</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PARCOURS -->
+    <section class="section section--alt" id="parcours" aria-labelledby="titre-parcours">
+      <div class="container">
+        <h2 class="section__title" id="titre-parcours">Parcours</h2>
+        <div class="timeline-grid">
+          <div>
+            <h3 class="subheading">Expériences</h3>
+            <ol class="timeline">
+              <li>
+                <p class="timeline__date">01/2025 – 02/2027</p>
+                <h4>Data Scientist en alternance · Crédit Agricole de Lorraine</h4>
+                <p>Modèles de classification pour cibler les actions commerciales, indicateur d'intensité de la relation client, études d'attrition, pipelines SAS/SQL avec contrôles qualité. Briefs construits avec les services métier.</p>
+              </li>
+              <li>
+                <p class="timeline__date">04/2025 – 06/2025</p>
+                <h4>Professeur assistant Data Analysis · Le Wagon</h4>
+                <p>Accompagnement des élèves en Python, SQL et statistiques, revue de notebooks.</p>
+              </li>
+              <li>
+                <p class="timeline__date">11/2020 – 11/2024</p>
+                <h4>Chargé de marketing digital · Qare</h4>
+                <p>Segmentations clients et études statistiques ; budget média réduit de 60 % sans perte de performance.</p>
+              </li>
+              <li>
+                <p class="timeline__date">09/2019 – 11/2020</p>
+                <h4>Chargé de marketing digital · Eduservices</h4>
+                <p>Animation d'un réseau de 15 chargés de communication, formation aux outils d'analytics.</p>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="subheading">Formation</h3>
+            <ol class="timeline">
+              <li>
+                <p class="timeline__date">2025 – 2027</p>
+                <h4>Expert en ingénierie et science des données · OpenClassrooms</h4>
+                <p>RNCP niveau 7 (Bac+5), parcours Data Scientist Machine Learning, en alternance.</p>
+              </li>
+              <li>
+                <p class="timeline__date">2025</p>
+                <h4>Data Analyst · Le Wagon</h4>
+                <p>RNCP niveau 6.</p>
+              </li>
+              <li>
+                <p class="timeline__date">2019</p>
+                <h4>Master 2 Marketing digital · KEDGE Business School</h4>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="titre-contact">
+      <div class="container contact">
+        <h2 class="section__title" id="titre-contact">Contact</h2>
+        <p>Un poste, un projet ou une question sur mes travaux ? Écrivez-moi.</p>
+        <div class="hero__actions">
+          <a class="button" href="mailto:maximebarbier57@gmail.com">maximebarbier57@gmail.com</a>
+          <a class="button button--ghost" href="https://www.linkedin.com/in/maxime-barbier-40aba013b/">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Maxime Barbier</p>
+      <details class="legal">
+        <summary>Mentions légales et confidentialité</summary>
+        <p><strong>Éditeur</strong> : Maxime Barbier, Metz. Contact : maximebarbier57@gmail.com.</p>
+        <p><strong>Hébergement</strong> : GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis).</p>
+        <p><strong>Données personnelles</strong> : ce site ne dépose aucun cookie, n'utilise aucun outil de mesure d'audience et ne charge aucune ressource externe. Seule la préférence de thème (clair ou sombre) est enregistrée dans votre navigateur. GitHub, en tant qu'hébergeur, peut conserver des journaux techniques (dont l'adresse IP) : voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>.</p>
+        <p><strong>Propriété intellectuelle</strong> : les contenus de ce site sont la propriété de leur auteur, sauf mention contraire. Les projets OpenClassrooms reposent sur des scénarios d'entreprise fictifs.</p>
+      </details>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
