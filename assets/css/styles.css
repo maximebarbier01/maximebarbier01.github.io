@@ -208,6 +208,7 @@ a:hover { color: var(--primary-hover); }
   border: 1px solid var(--border); border-radius: var(--radius);
   background: #ffffff; /* les figures ont un fond blanc, lisible dans les deux thèmes */
 }
+.figure--map img { max-width: 900px; margin-inline: auto; }
 .figure figcaption { color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem; }
 
 /* ---------- Compétences ---------- */
